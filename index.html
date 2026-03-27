@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Rental Service</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="flex site-header">
+        <img src="images/robot.jpg" alt="Robot Image">
+        <div>
+            <h1>Robot Rental Service</h1>
+            <p class="tagline">Get instant pricing for your robot booking</p>
+        </div>
+    </header>
+
+    <main class="content-box">
+
+        <section class="quote-section">
+            <h2>Rental Price Calculator</h2>
+
+            <p class="intro-text">
+                Select a robot model and enter how many days you want to rent it.
+            </p>
+
+            <div class="model-info">
+                <p><strong>Available Models:</strong></p>
+                <ul>
+                    <li>Model XYZ — $100/day</li>
+                    <li>Model CPRG — $213/day</li>
+                </ul>
+            </div>
+
+            <div class="result-box">
+                <p>
+                    You selected <span id="model-text">Model XYZ</span> for 
+                    <span id="duration-text">0</span> days.
+                </p>
+
+                <p class="total-price">
+                    Total Cost: $<span id="calculated-cost">0.00</span>
+                </p>
+            </div>
+
+            <div class="flex button-row">
+                <p id="model-button" class="action-button">Change Model</p>
+                <p id="duration-button" class="action-button">Set Duration</p>
+            </div>
+
+            <p class="closing-text">
+                Thank you for using our robot rental system.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            Image credit:
+            <a href="https://unsplash.com/@possessedphotography">Possessed Photography</a>
+        </p>
+    </footer>
+
+    <!-- JS -->
+    <script src="scripts/scripts.js"></script>
+
+</body>
+</html>
